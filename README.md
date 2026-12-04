@@ -62,3 +62,12 @@ ONNX. The conversion matches the original PyTorch model to within 0.00001 per pi
 
 MIT, made by [atu](https://github.com/atuuuuuuu). Real-ESRGAN is by Xintao Wang and others under the BSD 3-Clause
 license (see `public/models/LICENSE-Real-ESRGAN.txt`).
+
+## More by atu
+
+- [Convrt](https://github.com/atuuuuuuu/Convrt): hold Shift while dragging a file to convert it (HEIC to JPG, MOV to MP4, images to PDF). macOS.
+- [Wheelie](https://github.com/atuuuuuuu/Wheelie): reverse your mouse wheel and keep your trackpad natural. macOS.
+- [Ejectr](https://github.com/atuuuuuuu/Ejectr): tells you which app is stopping a drive from ejecting. macOS.
+- [Hookline](https://github.com/atuuuuuuu/hookline): see the parts of every song on Spotify's progress bar and loop any part.
+- [Unpacked](https://github.com/atuuuuuuu/unpacked): explore your Spotify, Instagram and YouTube data exports in the browser.
+- [Humanizer](https://github.com/atuuuuuuu/humanizer): find the sentences that read machine-made and rewrite only those.
